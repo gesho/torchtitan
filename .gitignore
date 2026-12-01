@@ -1,0 +1,27 @@
+# Data and run artefacts (large, regenerable)
+dataset/
+outputs/
+logs/
+
+# Neuron compiler / runtime artefacts, if they land in the repo
+*.neff
+*.ntff
+neuron-compile-cache/
+neuronxcc-*/
+MODULE_*/
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
